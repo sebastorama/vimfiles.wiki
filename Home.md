@@ -43,3 +43,13 @@ sudo apt remove vim vim-runtime gvim vim-tiny vim-common vim-gui-common vim-nox
 ## Check if you have what you want:
 `vim --version`
 
+## Next Steps:
+
+```
+1 - git clone https://github.com/sebastorama/vimfiles.git ~/.vim
+2 - ln -s ~/.vim/vimrc ~/.vimrc
+4 - git clone https://github.com/VundleVim/Vundle.vim.git ~/.vim/bundle/Vundle.vim
+5 - Open vim and call "PluginInstall"
+6 - Compile the command-t extension ( see *command-t-compile* https://github.com/wincent/Command-T )
+7 - You'll be good to go (probably...)
+```
